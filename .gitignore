@@ -1,0 +1,22 @@
+# Never commit Garmin OAuth tokens
+.garminconnect/
+*token*.json
+
+# Benchmark captures contain your personal training data
+benchmarks/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
